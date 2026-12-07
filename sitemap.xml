@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://www.nitikpsn.xyz/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/banner.jpg</image:loc>
+            <image:title>Nitik Paswan's desk with two laptops at night</image:title>
+            <image:caption>A desk with two laptops and a lamp at night.</image:caption>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://www.nitikpsn.xyz/photos.html</loc>
+        <lastmod>2026-12-07</lastmod>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-coding-event.jpg</image:loc>
+            <image:title>Nitik Paswan at a coding event in Delhi</image:title>
+            <image:caption>Nitik Paswan smiling at a coding event in Delhi, holding a participant badge in front of computer monitors.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-laptop-stickers.jpg</image:loc>
+            <image:title>Nitik Paswan with a sticker-covered laptop</image:title>
+            <image:caption>Nitik Paswan sitting at a desk with a laptop covered in stickers and a blue lanyard around his neck.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-hacktoberfest-delhi.jpg</image:loc>
+            <image:title>Nitik Paswan at Hacktoberfest Delhi</image:title>
+            <image:caption>Nitik Paswan with the Hacktoberfest Delhi community at a student technology meetup.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-online-presentation.jpg</image:loc>
+            <image:title>Nitik Paswan presenting an online session</image:title>
+            <image:caption>Nitik Paswan at a desk with a large monitor showing an online meeting and a second laptop.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-teaching-session-1.jpg</image:loc>
+            <image:title>Nitik Paswan teaching in New Delhi</image:title>
+            <image:caption>Nitik Paswan in a red shirt presenting to a classroom of students in New Delhi.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-teaching-session-2.jpg</image:loc>
+            <image:title>Nitik Paswan explaining a slide</image:title>
+            <image:caption>Nitik Paswan standing beside a screen while explaining a slide to students in New Delhi.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-teaching-session-3.jpg</image:loc>
+            <image:title>Students at Nitik Paswan's session</image:title>
+            <image:caption>Students at desks with laptops watching a presentation during Nitik Paswan's session in New Delhi.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-classroom-laptops.jpg</image:loc>
+            <image:title>Coding workshop in Delhi</image:title>
+            <image:caption>Students working on laptops in a classroom workshop in Delhi, with one student raising his hand.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-whiteboard-presentation.jpg</image:loc>
+            <image:title>Nitik Paswan presenting at a whiteboard</image:title>
+            <image:caption>Nitik Paswan presenting beside a whiteboard at the front of a room.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-friend-laptop.jpg</image:loc>
+            <image:title>Nitik Paswan and a friend working on a laptop</image:title>
+            <image:caption>Nitik Paswan and a friend sitting at a table with a laptop in a cafe.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-portrait.jpg</image:loc>
+            <image:title>Portrait of Nitik Paswan</image:title>
+            <image:caption>Close-up portrait of Nitik Paswan sitting at a table with a drink.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-halftone-portrait.jpg</image:loc>
+            <image:title>Halftone portrait of Nitik Paswan</image:title>
+            <image:caption>Black and white halftone-style portrait of Nitik Paswan holding a laptop.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.nitikpsn.xyz/img/gallery/nitik-paswan-event-collage.jpg</image:loc>
+            <image:title>Photo collage from a student tech event</image:title>
+            <image:caption>Three-panel photo collage of students at a technology event in Delhi.</image:caption>
+        </image:image>
+    </url>
+</urlset>
