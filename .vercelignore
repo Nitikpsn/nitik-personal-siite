@@ -1,0 +1,10 @@
+# Files that do not need to be served with the site.
+Nitik img/
+src/
+package.json
+package-lock.json
+tsconfig.json
+README.md
+.gitignore
+img/IMG_20261121_222536667.jpg
+img/threadlocked-2026-1280.png
