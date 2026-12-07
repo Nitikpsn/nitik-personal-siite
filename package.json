@@ -1,0 +1,13 @@
+{
+    "name": "nitik-personal-site",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Personal site of Nitik Paswan",
+    "scripts": {
+        "build": "tsc",
+        "watch": "tsc --watch"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
