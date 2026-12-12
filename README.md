@@ -1,59 +1,63 @@
 # nitikpsn.xyz
 
-This is my personal site.
+yo. this is my personal site. my name is Nitik Paswan and I am a class 11 student from Delhi. I build small things and this site is where I keep them. it is live at https://www.nitikpsn.xyz
 
-![Screenshot of the site](img/banner.jpg)
+I kept it simple on purpose. one page about me and one page for photos. no framework. no build magic. just plain files that load fast and do not get in the way.
 
-**Live site: https://www.nitikpsn.xyz**
+## what is on it
 
-## What this is
+- a short intro about me
+- my story so far in phases
+- the projects I finished so far
+- a photo gallery from coding events and classroom sessions
+- a contact section so people can reach me
+- light and dark theme that follows your device
 
-My personal site. A short intro, a little about how I got into building things, the projects I have finished so far, ways to reach me, and a photo gallery. I kept the main site to one page because that is all it needs right now, with a second page for photos.
+## tech stack
 
-## What is on it
+- HTML for the pages
+- CSS for the styling
+- TypeScript for the small script
+- tsc to compile TypeScript into JavaScript
+- Playfair Display font self hosted in the repo
+- Vercel for hosting
+- no framework
+- no runtime dependency
 
-- **Text first.** Plain black text on a white background, with one banner image at the top.
-- **Playfair Display** for all text, self-hosted so there is no external font request.
-- **No bright colors, cards, shadows or animation.**
-- **Automatic light and dark theme.** The page follows the device setting.
-- **A photo gallery.** Photos from coding events and classroom sessions, set up so they can show up in Google Images.
-- **A personal timeline.** My story so far, in phases.
-- **Two projects**, plus a link to the rest on GitHub.
-- **Responsive by default.** Photos move below the text on small screens.
+## how to run it
 
-## How it works
+you do not need a build step to see the site. just open index.html in a browser.
 
-The site is a few static files. `index.html` holds the home page, `photos.html` holds the photo gallery, and `css/style.css` holds the small text-first stylesheet. `js/main.js` is compiled from the TypeScript source in `src/main.ts`. Images live in `img/`, the self-hosted Playfair Display font lives in `fonts/`, and `favicon.ico` stays in the root because browsers ask for it there. `sitemap.xml` and `robots.txt` help search engines find the pages and images.
-
-There is no framework and no runtime dependency. The only build step compiles the TypeScript, and the compiled `js/main.js` is committed, so the site also works if you just open `index.html`.
-
-## Development
+if you want to change the TypeScript:
 
 ```sh
 npm install
-npm run build   # compile src/main.ts -> js/main.js
-npm run watch   # recompile on change
+npm run build
+npm run watch
 ```
 
-Then open `index.html` in a browser.
+the compiled file lives in js/main.js and I commit it. so the site still works even if you never run the build.
 
-## Project layout
+## how it works
 
-```text
-index.html
-photos.html
-favicon.ico
-robots.txt
-sitemap.xml
-css/style.css
-src/main.ts
-js/main.js
-fonts/playfair-display-latin.woff2
-img/banner.jpg
-img/gallery/
-img/nitik.jpg
-img/apple-touch-icon.png
-img/icon-192.png
-package.json
-tsconfig.json
-```
+index.html is the home page. photos.html is the gallery. css/style.css holds all the styles. src/main.ts is my only script and all it does is highlight the nav link for the section you are reading. images sit in img/ and the gallery ones sit in img/gallery/. the font sits in fonts/ so the site never calls an outside server. favicon.ico stays in the root because browsers keep asking for it. robots.txt and sitemap.xml help search engines find the pages and the photos.
+
+## notes
+
+- the page is readable even without CSS or JavaScript
+- the gallery uses plain links so every photo opens full size
+- the layout drops to one column on small screens
+- I add every project by hand so the site stays boring and fast
+
+## contact
+
+Email: nitikpsn@email.com
+
+GitHub: https://github.com/Nitikpsn
+
+LinkedIn: https://www.linkedin.com/in/nitik-paswan-10474b356/
+
+if you built something cool send it to me. I reply to almost everything.
+
+> AI Usage 
+> Gemani for stur and aliment and deploy guide
